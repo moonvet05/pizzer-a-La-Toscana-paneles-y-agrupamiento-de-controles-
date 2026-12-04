@@ -6,7 +6,7 @@
 
 ## Descripción del programa
 
-Este programa lo realicé en C# utilizando Windows Forms. Sirve para registrar pedidos de pizzas. Permite colocar los datos del cliente, elegir el tamaño de la pizza, agregar ingredientes extras y seleccionar el tipo de entrega. También permite calcular el precio final del pedido.
+Este programa Sirve para registrar pedidos de pizzas. Permite colocar los datos del cliente, elegir el tamaño de la pizza, agregar ingredientes extras y seleccionar el tipo de entrega. También permite calcular el precio final del pedido.
 
 ## Datos de entrada
 
